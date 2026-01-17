@@ -1,0 +1,501 @@
+State,District,Enrolment_Count,Update_Count,Month
+Tamil Nadu,District B,1209,813,1
+Maharashtra,District D,1193,770,9
+Karnataka,District D,1178,813,3
+Maharashtra,District A,1215,780,4
+Maharashtra,District B,1210,752,1
+Telangana,District A,1148,783,9
+Karnataka,District C,1173,810,8
+Karnataka,District C,1165,774,2
+Karnataka,District A,1163,809,8
+Maharashtra,District D,1140,812,7
+Tamil Nadu,District D,1191,827,11
+Karnataka,District A,1151,807,6
+Maharashtra,District A,1235,828,1
+Telangana,District C,1163,763,7
+Tamil Nadu,District D,1264,852,10
+Telangana,District A,1207,789,7
+Tamil Nadu,District C,1229,795,9
+Maharashtra,District D,1182,859,1
+Andhra Pradesh,District B,1201,762,2
+Tamil Nadu,District C,1151,840,11
+Telangana,District D,1178,782,9
+Maharashtra,District D,1160,835,9
+Tamil Nadu,District C,1203,848,6
+Andhra Pradesh,District B,1183,822,6
+Andhra Pradesh,District C,1182,832,4
+Karnataka,District D,1174,824,4
+Karnataka,District A,1228,770,5
+Telangana,District A,1197,730,3
+Tamil Nadu,District C,1185,763,1
+Tamil Nadu,District D,1154,829,1
+Karnataka,District A,1269,800,12
+Tamil Nadu,District D,1134,820,7
+Tamil Nadu,District C,1207,807,1
+Andhra Pradesh,District A,1157,783,1
+Karnataka,District D,1167,816,3
+Maharashtra,District A,1161,811,10
+Karnataka,District C,1217,768,4
+Maharashtra,District D,1186,757,4
+Andhra Pradesh,District A,1189,827,2
+Telangana,District C,1194,804,1
+Tamil Nadu,District A,1196,809,3
+Andhra Pradesh,District A,1226,788,11
+Tamil Nadu,District B,1171,804,4
+Telangana,District B,1188,823,3
+Telangana,District C,1255,821,8
+Andhra Pradesh,District B,1152,871,10
+Telangana,District C,1213,786,1
+Maharashtra,District B,1157,784,2
+Telangana,District A,1212,796,7
+Tamil Nadu,District C,1251,840,4
+Tamil Nadu,District C,1159,791,8
+Tamil Nadu,District A,1173,816,11
+Tamil Nadu,District C,1228,810,3
+Maharashtra,District C,1184,826,6
+Karnataka,District B,1150,807,9
+Andhra Pradesh,District C,1154,812,1
+Tamil Nadu,District D,1233,806,1
+Telangana,District A,1171,805,8
+Tamil Nadu,District B,1223,815,3
+Telangana,District B,1220,780,5
+Telangana,District D,1174,800,1
+Tamil Nadu,District A,1164,742,5
+Maharashtra,District A,1208,825,11
+Telangana,District B,1196,826,6
+Telangana,District C,1160,795,8
+Tamil Nadu,District B,1201,786,3
+Telangana,District A,1265,754,3
+Telangana,District D,1220,808,12
+Tamil Nadu,District B,1221,812,11
+Tamil Nadu,District A,1207,811,11
+Andhra Pradesh,District B,1192,761,10
+Maharashtra,District C,1195,832,9
+Maharashtra,District B,1154,806,4
+Telangana,District B,1245,771,4
+Maharashtra,District A,1209,786,12
+Telangana,District A,1126,781,7
+Andhra Pradesh,District A,1233,783,2
+Tamil Nadu,District B,1183,779,8
+Tamil Nadu,District C,1204,837,6
+Tamil Nadu,District D,1184,771,3
+Maharashtra,District D,1225,797,9
+Andhra Pradesh,District A,1170,764,5
+Maharashtra,District A,1157,819,8
+Maharashtra,District B,1200,795,7
+Andhra Pradesh,District D,1258,823,8
+Andhra Pradesh,District A,1208,809,7
+Andhra Pradesh,District C,1159,822,3
+Andhra Pradesh,District C,1200,870,2
+Tamil Nadu,District A,1134,741,7
+Karnataka,District A,1168,779,3
+Karnataka,District D,1168,844,3
+Andhra Pradesh,District D,1206,780,2
+Karnataka,District B,1230,796,4
+Karnataka,District D,1202,745,8
+Andhra Pradesh,District C,1190,718,12
+Karnataka,District C,1160,845,1
+Maharashtra,District A,1187,803,1
+Telangana,District D,1214,787,12
+Telangana,District B,1222,856,5
+Andhra Pradesh,District C,1171,793,11
+Tamil Nadu,District C,1233,779,5
+Andhra Pradesh,District B,1215,773,11
+Tamil Nadu,District B,1147,797,12
+Telangana,District C,1223,809,1
+Andhra Pradesh,District C,1238,760,6
+Maharashtra,District B,1217,776,1
+Karnataka,District C,1179,834,5
+Tamil Nadu,District A,1168,802,9
+Karnataka,District A,1164,835,12
+Karnataka,District B,1192,746,5
+Andhra Pradesh,District D,1235,803,6
+Karnataka,District B,1175,797,8
+Maharashtra,District B,1209,833,11
+Karnataka,District D,1212,797,1
+Andhra Pradesh,District D,1205,812,2
+Maharashtra,District D,1179,744,9
+Telangana,District A,1228,828,3
+Karnataka,District C,1245,773,6
+Andhra Pradesh,District A,1251,769,5
+Telangana,District C,1193,822,11
+Telangana,District A,1176,774,2
+Tamil Nadu,District C,1213,838,7
+Maharashtra,District A,1157,777,4
+Karnataka,District D,1163,705,1
+Andhra Pradesh,District B,1152,797,4
+Tamil Nadu,District A,1176,803,6
+Maharashtra,District C,1215,758,7
+Tamil Nadu,District D,1168,830,7
+Maharashtra,District A,1156,773,7
+Maharashtra,District A,1246,782,3
+Karnataka,District D,1210,806,6
+Maharashtra,District A,1192,827,8
+Tamil Nadu,District B,1202,847,4
+Maharashtra,District A,1162,768,8
+Karnataka,District B,1141,826,2
+Karnataka,District B,1173,765,10
+Tamil Nadu,District D,1178,771,9
+Telangana,District A,1223,813,9
+Telangana,District D,1206,795,8
+Maharashtra,District A,1217,752,10
+Andhra Pradesh,District A,1224,827,10
+Maharashtra,District C,1209,811,1
+Tamil Nadu,District A,1200,839,2
+Tamil Nadu,District D,1183,768,6
+Tamil Nadu,District B,1149,805,10
+Tamil Nadu,District A,1224,819,5
+Tamil Nadu,District C,1219,751,12
+Karnataka,District D,1173,771,9
+Telangana,District A,1233,829,5
+Tamil Nadu,District D,1176,818,2
+Andhra Pradesh,District C,1186,798,10
+Andhra Pradesh,District C,1258,797,4
+Andhra Pradesh,District D,1279,799,9
+Andhra Pradesh,District A,1165,786,1
+Karnataka,District B,1246,818,11
+Andhra Pradesh,District C,1234,757,1
+Tamil Nadu,District A,1220,765,12
+Maharashtra,District A,1173,796,7
+Andhra Pradesh,District B,1273,812,11
+Karnataka,District C,1221,788,3
+Karnataka,District C,1164,798,10
+Andhra Pradesh,District A,1258,811,2
+Maharashtra,District A,1220,815,9
+Andhra Pradesh,District B,1273,816,3
+Karnataka,District B,1243,770,2
+Telangana,District C,1181,776,12
+Tamil Nadu,District D,1171,781,8
+Karnataka,District C,1139,816,10
+Andhra Pradesh,District A,1184,784,6
+Tamil Nadu,District C,1133,813,6
+Andhra Pradesh,District D,1204,837,10
+Andhra Pradesh,District B,1181,826,11
+Telangana,District D,1249,779,7
+Tamil Nadu,District D,1171,814,7
+Tamil Nadu,District D,1245,760,11
+Telangana,District B,1246,797,6
+Karnataka,District D,1270,804,4
+Andhra Pradesh,District D,1229,794,11
+Maharashtra,District D,1198,781,9
+Andhra Pradesh,District A,1229,782,6
+Andhra Pradesh,District D,1192,822,4
+Karnataka,District B,1172,819,12
+Andhra Pradesh,District D,1185,831,3
+Telangana,District D,1179,837,4
+Telangana,District B,1113,817,3
+Tamil Nadu,District D,1188,756,2
+Maharashtra,District B,1231,783,5
+Andhra Pradesh,District D,1192,783,2
+Andhra Pradesh,District B,1274,821,6
+Karnataka,District D,1211,844,3
+Telangana,District D,1272,814,6
+Maharashtra,District A,1211,841,11
+Tamil Nadu,District A,1171,751,10
+Telangana,District D,1170,826,9
+Tamil Nadu,District D,1230,834,1
+Karnataka,District C,1248,744,6
+Karnataka,District B,1190,808,9
+Andhra Pradesh,District C,1220,755,11
+Maharashtra,District A,1235,814,4
+Tamil Nadu,District A,1170,838,11
+Telangana,District A,1209,801,12
+Karnataka,District A,1145,785,2
+Andhra Pradesh,District D,1175,824,4
+Andhra Pradesh,District A,1249,841,1
+Tamil Nadu,District D,1243,809,3
+Karnataka,District D,1216,807,10
+Maharashtra,District A,1143,777,9
+Karnataka,District A,1187,758,10
+Tamil Nadu,District B,1223,799,5
+Tamil Nadu,District C,1141,864,11
+Karnataka,District A,1219,821,6
+Tamil Nadu,District B,1241,811,3
+Karnataka,District B,1198,779,5
+Telangana,District C,1237,798,11
+Karnataka,District D,1218,765,8
+Karnataka,District A,1176,798,6
+Tamil Nadu,District C,1233,809,4
+Tamil Nadu,District A,1241,774,2
+Andhra Pradesh,District B,1221,775,9
+Andhra Pradesh,District B,1220,759,12
+Telangana,District D,1212,827,1
+Andhra Pradesh,District B,1160,801,1
+Karnataka,District B,1245,853,4
+Tamil Nadu,District C,1237,753,7
+Andhra Pradesh,District A,1183,760,1
+Andhra Pradesh,District A,1161,801,9
+Telangana,District C,1238,799,4
+Telangana,District D,1213,781,3
+Karnataka,District A,1213,794,1
+Tamil Nadu,District B,1230,845,10
+Telangana,District A,1228,809,4
+Andhra Pradesh,District B,1294,829,9
+Tamil Nadu,District D,1213,811,10
+Tamil Nadu,District C,1148,779,6
+Andhra Pradesh,District A,1219,808,6
+Telangana,District C,1179,760,1
+Andhra Pradesh,District A,1134,796,10
+Tamil Nadu,District B,1184,762,2
+Maharashtra,District C,1226,822,11
+Maharashtra,District A,1227,751,6
+Karnataka,District B,1199,858,2
+Andhra Pradesh,District C,1219,815,3
+Andhra Pradesh,District C,1193,808,4
+Karnataka,District A,1161,811,11
+Karnataka,District A,1220,809,5
+Karnataka,District A,1141,819,9
+Tamil Nadu,District B,1216,843,12
+Andhra Pradesh,District A,1279,803,4
+Tamil Nadu,District C,1193,783,11
+Karnataka,District C,1192,806,9
+Andhra Pradesh,District A,1190,762,11
+Tamil Nadu,District A,1251,787,10
+Tamil Nadu,District D,1169,812,3
+Karnataka,District C,1215,816,8
+Andhra Pradesh,District B,1244,814,12
+Karnataka,District D,1304,784,1
+Andhra Pradesh,District A,1245,796,11
+Maharashtra,District A,1229,830,9
+Telangana,District C,1228,848,9
+Telangana,District A,1155,785,10
+Telangana,District B,1260,789,2
+Karnataka,District C,1232,817,4
+Maharashtra,District A,1152,790,8
+Andhra Pradesh,District C,1219,794,7
+Tamil Nadu,District A,1167,841,1
+Andhra Pradesh,District A,1132,767,5
+Tamil Nadu,District A,1176,812,7
+Andhra Pradesh,District B,1181,787,4
+Maharashtra,District B,1189,793,1
+Tamil Nadu,District C,1210,815,9
+Karnataka,District A,1220,789,5
+Andhra Pradesh,District A,1230,816,11
+Andhra Pradesh,District B,1198,799,2
+Tamil Nadu,District A,1158,800,8
+Karnataka,District B,1212,790,11
+Karnataka,District A,1206,768,2
+Maharashtra,District C,1182,822,3
+Karnataka,District A,1143,782,10
+Karnataka,District A,1098,761,1
+Karnataka,District D,1190,784,11
+Telangana,District B,1207,808,2
+Maharashtra,District A,1233,875,7
+Andhra Pradesh,District A,1162,791,10
+Tamil Nadu,District D,1214,803,2
+Andhra Pradesh,District D,1123,804,6
+Maharashtra,District B,1222,823,3
+Tamil Nadu,District D,1222,795,4
+Maharashtra,District C,1184,779,11
+Karnataka,District D,1140,741,8
+Tamil Nadu,District C,1205,805,3
+Karnataka,District B,1195,806,10
+Andhra Pradesh,District B,1203,795,6
+Andhra Pradesh,District B,1141,799,1
+Tamil Nadu,District B,1173,810,7
+Tamil Nadu,District B,1245,810,8
+Maharashtra,District C,1164,791,11
+Maharashtra,District C,1216,798,8
+Karnataka,District B,1205,845,3
+Tamil Nadu,District D,1167,803,10
+Andhra Pradesh,District A,1137,763,1
+Maharashtra,District B,1174,762,9
+Maharashtra,District D,1245,781,6
+Andhra Pradesh,District A,1225,860,11
+Maharashtra,District B,1184,797,9
+Karnataka,District B,1244,799,7
+Tamil Nadu,District C,1194,807,1
+Andhra Pradesh,District A,1199,782,12
+Tamil Nadu,District A,1253,823,12
+Maharashtra,District D,1177,801,1
+Maharashtra,District C,1257,806,6
+Andhra Pradesh,District C,1212,830,5
+Karnataka,District C,1224,806,9
+Telangana,District C,1222,773,2
+Andhra Pradesh,District A,1164,834,8
+Telangana,District A,1242,833,11
+Telangana,District B,1173,744,5
+Karnataka,District B,1195,796,2
+Telangana,District C,1186,810,10
+Telangana,District C,1161,816,11
+Karnataka,District C,1216,816,11
+Telangana,District B,1229,783,12
+Telangana,District D,1172,827,6
+Telangana,District D,1162,815,10
+Andhra Pradesh,District B,1183,783,8
+Andhra Pradesh,District B,1193,820,4
+Andhra Pradesh,District B,1212,821,2
+Karnataka,District B,1162,822,12
+Maharashtra,District B,1217,813,11
+Telangana,District B,1240,833,5
+Telangana,District C,1208,754,12
+Karnataka,District C,1168,750,2
+Telangana,District C,1176,792,2
+Andhra Pradesh,District C,1203,787,6
+Maharashtra,District B,1109,802,11
+Tamil Nadu,District D,1195,750,10
+Telangana,District A,1181,826,9
+Andhra Pradesh,District B,1112,736,4
+Tamil Nadu,District A,1214,792,6
+Maharashtra,District D,1195,777,7
+Tamil Nadu,District C,1199,792,11
+Andhra Pradesh,District D,1157,785,6
+Tamil Nadu,District B,1180,776,8
+Karnataka,District C,1167,788,4
+Tamil Nadu,District B,1308,762,12
+Telangana,District C,1217,800,1
+Telangana,District A,1244,807,7
+Karnataka,District A,1220,748,3
+Andhra Pradesh,District A,1274,778,6
+Telangana,District D,1200,830,2
+Maharashtra,District B,1245,804,9
+Telangana,District D,1219,765,1
+Telangana,District A,1169,780,6
+Andhra Pradesh,District B,1189,782,6
+Tamil Nadu,District A,1149,811,5
+Telangana,District D,1245,821,5
+Karnataka,District D,1207,733,1
+Tamil Nadu,District D,1247,817,10
+Maharashtra,District A,1182,832,12
+Andhra Pradesh,District B,1234,778,5
+Maharashtra,District B,1233,785,2
+Tamil Nadu,District A,1236,788,7
+Tamil Nadu,District B,1204,832,3
+Tamil Nadu,District A,1182,826,4
+Maharashtra,District B,1190,795,3
+Tamil Nadu,District C,1189,790,3
+Maharashtra,District C,1172,754,4
+Tamil Nadu,District D,1171,799,5
+Karnataka,District C,1210,811,1
+Tamil Nadu,District C,1212,818,4
+Maharashtra,District C,1188,864,12
+Telangana,District A,1202,783,12
+Tamil Nadu,District C,1188,825,11
+Telangana,District C,1208,735,8
+Karnataka,District D,1211,870,10
+Andhra Pradesh,District C,1235,795,7
+Karnataka,District C,1284,774,9
+Tamil Nadu,District B,1166,789,5
+Telangana,District D,1215,823,10
+Telangana,District D,1173,830,4
+Maharashtra,District D,1185,774,8
+Telangana,District D,1199,798,9
+Maharashtra,District D,1178,775,7
+Andhra Pradesh,District D,1233,809,7
+Tamil Nadu,District A,1181,764,5
+Maharashtra,District C,1222,820,4
+Andhra Pradesh,District D,1191,812,10
+Telangana,District C,1164,818,1
+Telangana,District C,1164,841,10
+Andhra Pradesh,District A,1222,789,10
+Telangana,District D,1207,760,7
+Andhra Pradesh,District B,1234,780,1
+Maharashtra,District A,1280,786,1
+Maharashtra,District B,1236,762,5
+Andhra Pradesh,District C,1171,799,9
+Maharashtra,District C,1211,802,6
+Maharashtra,District A,1239,815,3
+Maharashtra,District A,1185,824,3
+Karnataka,District B,1230,802,7
+Tamil Nadu,District D,1236,762,6
+Telangana,District B,1217,824,9
+Karnataka,District A,1212,761,6
+Maharashtra,District B,1208,824,5
+Andhra Pradesh,District A,1225,787,10
+Maharashtra,District B,1169,833,7
+Tamil Nadu,District A,1211,843,1
+Maharashtra,District A,1171,825,12
+Andhra Pradesh,District A,1209,792,7
+Tamil Nadu,District D,1220,745,3
+Maharashtra,District B,1193,778,9
+Tamil Nadu,District B,1155,821,6
+Telangana,District B,1223,859,9
+Telangana,District A,1176,877,5
+Maharashtra,District B,1143,789,7
+Tamil Nadu,District B,1166,772,4
+Andhra Pradesh,District A,1171,810,7
+Maharashtra,District C,1135,806,1
+Telangana,District A,1134,828,7
+Telangana,District B,1171,791,8
+Maharashtra,District A,1247,779,5
+Tamil Nadu,District C,1203,848,2
+Telangana,District A,1183,798,5
+Tamil Nadu,District B,1206,817,6
+Telangana,District C,1197,766,12
+Telangana,District D,1206,811,2
+Karnataka,District B,1163,802,6
+Telangana,District C,1167,800,6
+Andhra Pradesh,District C,1146,750,1
+Maharashtra,District D,1227,828,1
+Maharashtra,District A,1217,804,11
+Tamil Nadu,District A,1263,731,10
+Telangana,District B,1190,796,3
+Andhra Pradesh,District D,1204,834,10
+Tamil Nadu,District A,1202,874,10
+Karnataka,District D,1144,806,12
+Tamil Nadu,District A,1154,795,3
+Tamil Nadu,District C,1230,749,4
+Telangana,District A,1104,802,2
+Karnataka,District D,1175,822,9
+Tamil Nadu,District C,1143,798,10
+Andhra Pradesh,District C,1205,778,12
+Andhra Pradesh,District C,1190,814,11
+Maharashtra,District D,1210,805,7
+Karnataka,District B,1259,800,7
+Karnataka,District B,1152,851,6
+Maharashtra,District B,1188,811,3
+Tamil Nadu,District D,1244,785,6
+Karnataka,District C,1232,819,12
+Andhra Pradesh,District B,1141,794,8
+Andhra Pradesh,District D,1163,798,8
+Telangana,District B,1214,761,11
+Karnataka,District A,1156,792,9
+Tamil Nadu,District B,1261,823,1
+Maharashtra,District B,1210,791,1
+Maharashtra,District C,1163,848,3
+Tamil Nadu,District D,1190,806,3
+Telangana,District C,1187,825,10
+Maharashtra,District C,1181,805,8
+Karnataka,District C,1194,813,10
+Telangana,District C,1214,772,1
+Karnataka,District C,1212,757,2
+Andhra Pradesh,District B,1159,775,2
+Telangana,District C,1230,721,3
+Maharashtra,District C,1128,836,6
+Telangana,District D,1157,864,1
+Telangana,District A,1180,795,2
+Telangana,District B,1220,801,1
+Telangana,District B,1235,781,5
+Karnataka,District B,1180,841,7
+Andhra Pradesh,District C,1203,841,8
+Tamil Nadu,District C,1155,825,10
+Telangana,District C,1195,800,1
+Maharashtra,District D,1187,807,7
+Telangana,District A,1237,786,5
+Maharashtra,District C,1229,774,10
+Karnataka,District A,1192,800,1
+Maharashtra,District D,1228,828,3
+Tamil Nadu,District B,1203,786,7
+Andhra Pradesh,District C,1289,824,10
+Maharashtra,District A,1150,767,1
+Maharashtra,District A,1195,803,7
+Andhra Pradesh,District C,1147,794,5
+Tamil Nadu,District B,1159,763,1
+Telangana,District B,1225,802,1
+Maharashtra,District B,1188,783,1
+Andhra Pradesh,District D,1196,776,11
+Karnataka,District A,1250,776,9
+Andhra Pradesh,District A,1231,821,11
+Karnataka,District A,1219,794,3
+Tamil Nadu,District D,1174,785,5
+Telangana,District A,1196,829,11
+Andhra Pradesh,District D,1216,789,10
+Maharashtra,District B,1214,822,12
+Tamil Nadu,District C,1134,807,9
+Andhra Pradesh,District A,1159,751,6
+Maharashtra,District A,1201,818,12
+Andhra Pradesh,District B,1112,825,9
+Karnataka,District C,1222,866,8
+Andhra Pradesh,District D,1136,780,8
+Andhra Pradesh,District C,1185,783,1
+Andhra Pradesh,District B,1185,822,9
